@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import 'leaflet/dist/leaflet.css'
+import 'leaflet/dist/leaflet.css';
 import { Plus_Jakarta_Sans } from 'next/font/google'
 import Footer from "@/components/widget/footer"
 
@@ -40,7 +40,6 @@ export default function RootLayout({
         className={`${plusJakarta.className} antialiased`}
       >
         {children}
-        <Footer />
       </body>
     </html>
   );

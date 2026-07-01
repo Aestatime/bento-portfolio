@@ -14,6 +14,7 @@ import Map from '../components/widget/map';
 import Link from 'next/link';
 import { Pixelify_Sans } from 'next/font/google'
 import StackedBento from '../components/widget/StackedBento';
+const MotionImage = motion.create(Image)
 
 const pixelifySans = Pixelify_Sans({
   subsets: ['latin'],
@@ -164,13 +165,13 @@ export default function Home() {
                 {/* Container Gambar  */}
                 <div className="relative h-full flex-1 w-full rounded-4xl overflow-hidden bg-gray-50">
                   <AnimatePresence mode="wait">
-                    <motion.img
+                    <MotionImage
                     key={activeTab.label}
                     src={activeTab.image}
+                    fill
                     draggable={false}
                     initial={{ opacity: 0, scale: 1.1 }}
                     animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0, scale: 0.95 }}
                     transition={{ duration: 0.3, ease: "easeInOut" }}
                     className="absolute inset-0 w-full h-full object-cover"
                     alt="Active Tab Content"
