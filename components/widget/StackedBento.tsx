@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Pixelify_Sans } from 'next/font/google'
+import { Heading } from "../ui/typography";
 
 const pixelifySans = Pixelify_Sans({
   subsets: ['latin'],
@@ -49,7 +50,7 @@ className={`relative w-full h-64 ${isWide ? 'md:h-80 lg:h-96' : 'md:h-64 lg:h-72
         box rounded-[2.5rem] overflow-hidden cursor-pointer shadow-sm hover:shadow-xl transition-shadow duration-300`}>
       {/* Judul Seksi */}
       <div className="absolute top-6 left-6 z-30">
-        <h3 className={`text-zinc-800 text-2xl font-bold tracking-tight ${pixelifySans.className}`}>{title}</h3>
+        <Heading>{title}</Heading>
       </div>
       {/* Area Kartu */}
       <div className="relative w-full h-full flex items-center justify-center">
