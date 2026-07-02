@@ -15,6 +15,7 @@ import Link from 'next/link';
 import { Pixelify_Sans } from 'next/font/google'
 import StackedBento from '../components/widget/StackedBento';
 const MotionImage = motion.create(Image)
+import { Heading, SubHeading2, SubHeading3, BodyText } from '@/components/ui/typography'
 
 const pixelifySans = Pixelify_Sans({
   subsets: ['latin'],
@@ -90,56 +91,38 @@ export default function Home() {
   
   return (
     <main>
-      <div className="py-10 px-6 sm:px-8 md:px-12 lg:px-45">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css"></link>
+      <div className="py-15 px-6 sm:px-8 md:px-12 xl:px-45">
         {/* BENTO BOX */}
-        <div className="grid grid-cols-1 lg:grid-cols-4 md:grid-cols-3 grid-rows-3 gap-5">
+        <div className="grid items grid-cols-1 md:grid-cols-3 lg:grid-rows-3 xl:grid-cols-4 gap-5">
           {/* BENTO PERTAMA */}
-            <div className="box relative overflow-hidden lg:col-span-2 row-span-2 p-5 lg:p-10 rounded-4xl drop-shadow-md">
+            <div className="box relative overflow-hidden md:col-span-3 lg:col-span-3 xl:col-span-2 row-span-2 p-5 lg:p-10 rounded-4xl shadow-sm hover:shadow-xl transition-shadow duration-300">
                     <div className="flex items-start gap-4">
-                            <Image src="/profilepict.webp" width={120} height={120} alt={"profilePicture"} className="hidden md:block xl:block rounded-md select-none" draggable="false" />
-                        <div className='flex-1 mt-3'>
-                            <h2 className={'text-3xl text-zinc-900 font-semibold ' + pixelifySans.className}>Hello, my name is 'Azmi</h2>
-                            <p className="text-gray-500 mt-2 text-sm">(Also Known As Aesta)</p>
-                            <p className="text-zinc-800 text-sm lg:text-lg">A graphic designer</p>
+                            <Image src="/profilepict.webp" width={120} height={120} alt={"profilePicture"} className="hidden md:block xl:block rounded-md select-none shrink-0" draggable="false" />
+                        <div className='flex-1 mt-3 min-w-0'>
+                            <Heading>Hello, my name is 'Azmi</Heading>
+                            <BodyText>(Also Known As Aesta)</BodyText>
+                            <SubHeading2>A graphic designer</SubHeading2>
                         </div>
                     </div>
                     <div className='flex-1 mt-4 lg:mt-10 space-y-2 text-zinc-800'>
-                            <p className="lg:text-md">I am a student with a strong passion for graphic design. I have been exploring design since elementary school and have gained hands-on experience through various projects. I also worked as a graphic designer in a school organization for one year, where I developed skills in visual communication, teamwork, and creative problem-solving.</p>
-                            <p className="lg:text-md">In addition to design, I have a growing interest in photography and programming, which helps me approach creative work from both artistic and technical perspectives.</p>
+                            <BodyText>I'am a student with a strong passion for graphic design. I have been exploring design since elementary school and have gained hands-on experience through various projects. I also worked as a graphic designer in a school organization for one year, where I developed skills in visual communication, teamwork, and creative problem-solving.</BodyText>
+                            <BodyText>In addition to design, I have a growing interest in photography and programming, which helps me approach creative work from both artistic and technical perspectives.</BodyText>
                     </div>
-                    <div className="flex gap-1 lg:gap-3 items-center text-center pt-5 lg:pt-10">
-                        <a className="flex lg:mt-16 group lg:text-[15px] text-[12px] whitespace-nowrap text-zinc-800" href="/tentang-kami">
-                            Instagram
-                            <div className="relative overflow-hidden w-4 h-4">
-                            <svg className="group-hover:-translate-y-5 group-hover:translate-x-5 duration-500 transition-transform ease-in-out-circ fill-light-gray stroke-[0.2]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16.0037 9.41421L7.39712 18.0208L5.98291 16.6066L14.5895 8H7.00373V6H18.0037V17H16.0037V9.41421Z"></path></svg>
-                            <svg className="absolute top-0 group-hover:translate-x-0 duration-500 group-hover:translate-y-0 transition-all ease-in-out-circ translate-y-5 -translate-x-5 fill-light-gray stroke-[0.2]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16.0037 9.41421L7.39712 18.0208L5.98291 16.6066L14.5895 8H7.00373V6H18.0037V17H16.0037V9.41421Z"></path></svg>
-                            </div>
-                        </a>
-                        <a className="flex group lg:mt-16 text-[12px] lg:text-[15px] whitespace-nowrap text-zinc-800" href="https://forms.gle/vs3PuVDtMdWqZaPG6">
-                            Personal ig
-                            <div className="relative overflow-hidden w-4 h-4">
-                            <svg className="group-hover:-translate-y-5 group-hover:translate-x-5 duration-500 transition-transform ease-in-out-circ fill-light-gray stroke-[0.2]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16.0037 9.41421L7.39712 18.0208L5.98291 16.6066L14.5895 8H7.00373V6H18.0037V17H16.0037V9.41421Z"></path></svg>
-                            <svg className="absolute top-0 group-hover:translate-x-0 duration-500 group-hover:translate-y-0 transition-all ease-in-out-circ translate-y-5 -translate-x-5 fill-light-gray stroke-[0.2]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16.0037 9.41421L7.39712 18.0208L5.98291 16.6066L14.5895 8H7.00373V6H18.0037V17H16.0037V9.41421Z"></path></svg>
-                            </div>
-                        </a>
-                        <a className="flex group lg:mt-16 text-[12px] lg:text-[15px] whitespace-nowrap text-zinc-800" href="https://github.com/Aestatime">
-                            Github
-                            <div className="relative overflow-hidden w-4 h-4">
-                            <svg className="group-hover:-translate-y-5 group-hover:translate-x-5 duration-500 transition-transform ease-in-out-circ fill-light-gray stroke-[0.2]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16.0037 9.41421L7.39712 18.0208L5.98291 16.6066L14.5895 8H7.00373V6H18.0037V17H16.0037V9.41421Z"></path></svg>
-                            <svg className="absolute top-0 group-hover:translate-x-0 duration-500 group-hover:translate-y-0 transition-all ease-in-out-circ translate-y-5 -translate-x-5 fill-light-gray stroke-[0.2]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16.0037 9.41421L7.39712 18.0208L5.98291 16.6066L14.5895 8H7.00373V6H18.0037V17H16.0037V9.41421Z"></path></svg>
-                            </div>
-                        </a>
-                        <a className="flex group lg:mt-16 text-[12px] lg:text-[15px] whitespace-nowrap text-zinc-800" href="mailto:aestatime@gmail.com">
-                            Contact Me
-                            <div className="relative overflow-hidden w-4 h-4">
-                            <svg className="group-hover:-translate-y-5 group-hover:translate-x-5 duration-500 transition-transform ease-in-out-circ fill-light-gray stroke-[0.2]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16.0037 9.41421L7.39712 18.0208L5.98291 16.6066L14.5895 8H7.00373V6H18.0037V17H16.0037V9.41421Z"></path></svg>
-                            <svg className="absolute top-0 group-hover:translate-x-0 duration-500 group-hover:translate-y-0 transition-all ease-in-out-circ translate-y-5 -translate-x-5 fill-light-gray stroke-[0.2]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16.0037 9.41421L7.39712 18.0208L5.98291 16.6066L14.5895 8H7.00373V6H18.0037V17H16.0037V9.41421Z"></path></svg>
-                            </div>
-                        </a>
-                    </div>
+                        <div className="flex flex-col gap-2 mt-6">
+                          <p className="text-lg font-bold text-zinc-800">Design Tools</p>
+                          <div className="flex flex-wrap gap-2">
+                            {['Photoshop', 'Illustrator', 'Figma', 'Canva', 'Lightroom'].map(tool => (
+                              <span key={tool} className="text-sm font-bold px-3 py-1 bg-zinc-100 rounded-full text-zinc-600">
+                                {tool}
+                              </span>
+                            ))}
+                          </div>
+                        </div>
             </div>
 {/* BATAS BENTO KE 2 */}
-            <div className="box relative overflow-hidden lg:col-span-2 rounded-4xl p-5 lg:p-10 drop-shadow-md">
+          <div className='md:col-span-2 lg:col-span-2 row-span-2 flex flex-col gap-5'>
+                        <div className="box relative overflow-hidden row-span-1 md:col-span-2 lg:col-span-2 self-start rounded-4xl p-5 lg:p-10 shadow-sm hover:shadow-xl transition-shadow duration-300">
               {/* NOTION ICON */}
               <div className='flex items-start gap-4'>
                 <div className="w-16 h-16 bg-black rounded-2xl flex items-center justify-center shrink-0">
@@ -147,10 +130,10 @@ export default function Home() {
                 <path d="M6.017 4.313l55.333 -4.087c6.797 -0.583 8.543 -0.19 12.817 2.917l17.663 12.443c2.913 2.14 3.883 2.723 3.883 5.053v68.243c0 4.277 -1.553 6.807 -6.99 7.193L24.467 99.967c-4.08 0.193 -6.023 -0.39 -8.16 -3.113L3.3 79.94c-2.333 -3.113 -3.3 -5.443 -3.3 -8.167V11.113c0 -3.497 1.553 -6.413 6.017 -6.8z"/>
                 </svg>
                 </div>
-                  <p className={'text-3xl text-zinc-900 font-semibold pt-2 ' + pixelifySans.className}>Notion Template</p>
+                  <Heading>Notion Template</Heading>
               </div>
                         <div className="flex-1">
-                          <p className="text-zinc-800 text-[16px] mt-2">Hey! I also create a Notion template. If you're interested or want to buy the template, you can click the button below to check my store!</p>
+                          <BodyText className='pt-2'>Hey! I also create a Notion template. If you're interested or want to buy the template, you can click the button below to check my store!</BodyText>
                                 <a className='mt-5 group relative items-center flex rounded-2xl w-fit bg-gray-400/40 px-2 py-1.5 group text-zinc-800 shadow transition' href="https://lynk.id/aestatime">
                                     <span className="text-[15px] font-bold">See More</span>
                                     <div className='ml-1 relative overflow-hidden w-4 h-4'>
@@ -160,15 +143,18 @@ export default function Home() {
                                 </a>
                         </div>
             </div>
-{/* BATAS BENTO KE 3 */}
-            <div className="rounded-4xl relative w-full aspect-square lg:aspect-auto overflow-hidden col-span-1 drop-shadow-md">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5 flex-1 min-h-0 md:min-h-0">
+              {/* BATAS BENTO KE 3 */}
+            <div className="rounded-4xl relative w-full h-85 md:h-full overflow-hidden col-span-1 shadow-sm hover:shadow-xl transition-shadow duration-300">
                 {/* Container Gambar  */}
-                <div className="relative h-full flex-1 w-full rounded-4xl overflow-hidden bg-gray-50">
+                <div className="relative h-full w-full rounded-4xl overflow-hidden bg-gray-50">
                   <AnimatePresence mode="wait">
                     <MotionImage
                     key={activeTab.label}
                     src={activeTab.image}
                     fill
+                    sizes="(max-width: 768px) 50vw, 25vw"
+                    priority={activeTab.label === 'Me'}
                     draggable={false}
                     initial={{ opacity: 0, scale: 1.1 }}
                     animate={{ opacity: 1, scale: 1 }}
@@ -206,24 +192,24 @@ export default function Home() {
           })}
         </div>
             </div>
-{/* BATAS BENTO KE 5 */}
-            <div className="box aspect-square lg:aspect-auto overflow-hidden rounded-4xl drop-shadow-md items-center justify-center col-span-1">
+            {/* BATAS BENTO KE 4 */}
+            <div className="box relative w-full h-85 md:h-full overflow-hidden rounded-4xl items-center justify-center col-span-1 shadow-sm hover:shadow-xl transition-shadow duration-300">
               <Map></Map>
             </div>
-{/* BATAS BENTO KE 6 */}
-              <StackedBento
+            </div>
+          </div>
+{/* BATAS BENTO KE 5 */}
+    <StackedBento
     title="Visual Gallery" 
     cards={PHOTO_CARDS} 
     href="/photo-gallery" 
-  />
-{/* BATAS BENTO KE 7 */}
-              <div className="xl:col-span-2">
+    />
+{/* BATAS BENTO KE 6 */}
     <StackedBento 
       title="Design Archive" 
       cards={DESIGN_CARDS} 
       href="/design-archive" 
     />
-  </div>
           </div>
           </div>
         </main>

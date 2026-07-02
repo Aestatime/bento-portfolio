@@ -39,19 +39,18 @@ useEffect(() => {
   }, []);
 
   return (
-    <a href={href} className="block w-full lg:col-span-2">
+    <a href={href} className="block w-full xl:col-span-2">
             <motion.div
         initial="rest"
         whileHover={isMobile ? undefined : "hover"} 
         animate={isMobile ? "hover" : "rest"}
         whileTap={{ scale: 0.98 }}
 className={`relative w-full h-64 ${isWide ? 'md:h-80 lg:h-96' : 'md:h-64 lg:h-72'} 
-        box rounded-[2.5rem] overflow-hidden cursor-pointer drop-shadow-md`}>
+        box rounded-[2.5rem] overflow-hidden cursor-pointer shadow-sm hover:shadow-xl transition-shadow duration-300`}>
       {/* Judul Seksi */}
       <div className="absolute top-6 left-6 z-30">
         <h3 className={`text-zinc-800 text-2xl font-bold tracking-tight ${pixelifySans.className}`}>{title}</h3>
       </div>
-
       {/* Area Kartu */}
       <div className="relative w-full h-full flex items-center justify-center">
         {cards.map((card) => (

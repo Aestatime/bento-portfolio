@@ -9,7 +9,5 @@ body {
 }
 
 .box {
-  background: oklch(96.7% 0.001 286.375);
-  min-height: 25vh;
-  min-width: 25vh;
+  background: oklch(98.5% 0 0);
 }
