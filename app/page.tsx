@@ -16,6 +16,7 @@ import { Pixelify_Sans } from 'next/font/google'
 import StackedBento from '../components/widget/StackedBento';
 const MotionImage = motion.create(Image)
 import { Heading, SubHeading2, SubHeading3, BodyText } from '@/components/ui/typography'
+import PixelEyes from '@/components/widget/PixelEyes';
 
 const pixelifySans = Pixelify_Sans({
   subsets: ['latin'],
@@ -145,7 +146,7 @@ export default function Home() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5 flex-1 min-h-0 md:min-h-0">
               {/* BATAS BENTO KE 3 */}
-            <div className="rounded-4xl relative w-full h-85 md:h-full overflow-hidden col-span-1 shadow-sm hover:shadow-xl transition-shadow duration-300">
+            <div className="rounded-4xl relative h-72 w-full md:h-full overflow-hidden col-span-1 shadow-sm hover:shadow-xl transition-shadow duration-300">
                 {/* Container Gambar  */}
                 <div className="relative h-full w-full rounded-4xl overflow-hidden bg-gray-50">
                   <AnimatePresence mode="wait">
@@ -193,7 +194,7 @@ export default function Home() {
         </div>
             </div>
             {/* BATAS BENTO KE 4 */}
-            <div className="box relative w-full h-85 md:h-full overflow-hidden rounded-4xl items-center justify-center col-span-1 shadow-sm hover:shadow-xl transition-shadow duration-300">
+            <div className="box relative w-full h-72 md:h-full overflow-hidden rounded-4xl items-center justify-center col-span-1 shadow-sm hover:shadow-xl transition-shadow duration-300">
               <Map></Map>
             </div>
             </div>
@@ -210,6 +211,19 @@ export default function Home() {
       cards={DESIGN_CARDS} 
       href="/design-archive" 
     />
+    {/* Social Media */}
+    {/*
+        <div className="grid grid-cols-1 xl:grid-cols-4 gap-5 xl:col-span-4">
+          <div className='box relative overflow-hidden col-span-1 md:col-span-2 lg:col-span-2 xl:col-span-2 self-start rounded-4xl p-5 lg:p-10 shadow-sm hover:shadow-xl transition-shadow duration-300'>
+      tes
+    </div>
+    <div className='box relative w-full md:h-full overflow-hidden col-span-1 md:col-span-1 lg:col-span-1 rounded-4xl p-5 lg:p-10 shadow-sm hover:shadow-xl transition-shadow duration-300'>
+      tes
+    </div>
+    <div className='box relative overflow-hidden col-span-1 md:col-span-1 lg:col-span-1 rounded-4xl shadow-sm hover:shadow-xl transition-shadow duration-300'>
+      <PixelEyes />
+    </div>
+    </div> */} 
           </div>
           </div>
         </main>

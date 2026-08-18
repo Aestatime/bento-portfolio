@@ -21,8 +21,8 @@ export default function InteractiveMap() {
       })
 
       const map = L.map(mapRef.current!, {
-        center: [-7.7956, 110.3695],
-        zoom: 9.5,
+        center: [-7.2623, 112.7480],
+        zoom: 10.5,
         zoomControl: false,
         attributionControl: false,
       })
