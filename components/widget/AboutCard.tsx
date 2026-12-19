@@ -133,8 +133,10 @@ export default function AboutCard() {
                         Currently a Psychology student at Universitas Airlangga. I passionate at digital design, especially in graphic design.
                         I&apos;ve been exploring design since elementary school
                         and gained hands-on experience through various projects.
+                      </p>
+                      <br />
+                      <p>
                         I also still learning and exploring other creative fields like photography, videography, 3D modeling, and coding to enhance my problem-solving skills and creativity.
-                        problem-solving.
                       </p>
                     </div>
 
