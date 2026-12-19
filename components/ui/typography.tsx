@@ -50,7 +50,7 @@ export function SubHeading3({ children, className }: TypographyProps) {
 export function BodyText({ children, className }: TypographyProps) {
   return (
     <p className={cn(
-      'text-sm sm:text-[13px] md:text-[13px] lg:text-[14px] xl:text-[15px] font-normal text-zinc-700 leading-relaxed',
+      'text-sm sm:text-[13px] md:text-[13px] lg:text-[14px] xl:text-[16px] font-normal text-zinc-700 leading-relaxed',
       className
     )}>
       {children}

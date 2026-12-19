@@ -23,7 +23,7 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: {
-    default: 'Azmi - Graphic Designer',
+    default: "Miftahul 'Azmi",
     template: '%s | Azmi Portfolio',
   },
   description: 'Student & Graphic Designer from Yogyakarta',

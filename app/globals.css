@@ -11,3 +11,21 @@ body {
 .box {
   background: oklch(98.5% 0 0);
 }
+
+html {
+  scrollbar-gutter: stable;
+}
+
+.maplibregl-ctrl-attrib.maplibregl-compact {
+  opacity: 0.55;
+  margin: 10px;
+}
+
+.maplibregl-ctrl-attrib.maplibregl-compact:hover {
+  opacity: 1;
+}
+
+.maplibregl-ctrl-attrib-button {
+  width: 20px;
+  height: 20px;
+}
